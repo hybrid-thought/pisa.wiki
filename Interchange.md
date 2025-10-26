@@ -1,0 +1,30 @@
+# PISA Process Interchange Representation
+
+## Properties
+
+- <a id="properties/meta"></a>**`meta`** *(object, required)*: Metadata about a process. Can contain additional properties.
+  - <a id="properties/meta/additionalProperties"></a>**Additional properties** *(string)*: Additional metadata associated with the process.
+  - <a id="properties/meta/properties/name"></a>**`name`** *(string, required)*: The name of the process.
+  - <a id="properties/meta/properties/description"></a>**`description`** *(string)*: A brief description of the process.
+  - <a id="properties/meta/properties/version"></a>**`version`** *(string)*: The version of the process.
+- <a id="properties/entry"></a>**`entry`** *(array, required)*: The entry points of the process. Length must be at least 1.
+  - <a id="properties/entry/items"></a>**Items** *(string)*: The step id of an entry point. Must match pattern: `^[a-zA-Z].*$` ([Test](https://regexr.com/?expression=%5E%5Ba-zA-Z%5D.%2A%24)).
+- <a id="properties/steps"></a>**`steps`** *(object, required)*: The steps in the process, with the keys as the step ids. Number of properties must be at least 1. Cannot contain additional properties.
+  - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24"></a>**`^[a-zA-Z].*$`** *(object)*: Number of properties must be at least 1. Cannot contain additional properties.
+    - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/meta"></a>**`meta`** *(object, required)*: Metadata about a process step. Can contain additional properties.
+      - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/meta/additionalProperties"></a>**Additional properties** *(string)*: Additional metadata associated with the process step.
+      - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/meta/properties/name"></a>**`name`** *(string, required)*: The name of the process step.
+      - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/meta/properties/description"></a>**`description`** *(string)*: A brief description of the process step.
+    - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/attributes"></a>**`attributes`** *(object)*: The attribute interface for the step with the keys being the parameter names, Parameter names may be prefixed with an underscore to indicate that they are internal to the step. Cannot contain additional properties.
+      - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/attributes/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A%24"></a>**`^_?[a-zA-Z].*$`** *(object)*: The declaration of the attribute. Cannot contain additional properties.
+        - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/attributes/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A%24/properties/type"></a>**`type`** *(string, required)*: The type of the attribute.
+        - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/attributes/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A%24/properties/mode"></a>**`mode`** *(string, required)*: The mode of the attribute. Must be one of: "input", "output", "input-output", or "local".
+        - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/attributes/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A%24/properties/description"></a>**`description`** *(string)*: A brief description of the attribute.
+    - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/states"></a>**`states`** *(object, required)*: The states of the step, with the keys being the state names. Internal state names may be prefixed with an underscore. Number of properties must be at least 1. Cannot contain additional properties.
+      - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/states/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A"></a>**`^_?[a-zA-Z].*`** *(object)*: The events that the state responds to. Number of properties must be at least 1. Cannot contain additional properties.
+        - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/states/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A"></a>**`^[a-zA-Z].*`** *(object)*: The guard predicates, must include atleast 'true'. Number of properties must be at least 1. Cannot contain additional properties.
+          - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/states/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A"></a>**`^[a-zA-Z].*`** *(array)*: The sequence of operations to be performed by the step in response to an event. Length must be at least 1.
+            - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/states/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A/items"></a>**Items** *(object)*: An operation with arguments. Number of properties must be equal to 1. Cannot contain additional properties.
+              - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/states/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A/items/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24"></a>**`^[a-zA-Z].*$`** *(object)*: The arguments to the operation. Cannot contain additional properties.
+                - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/states/patternProperties/%5E_%3F%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A/patternProperties/%5E%5Ba-zA-Z%5D.%2A/items/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24"></a>**`^[a-zA-Z].*$`** *(string)*
+    - <a id="properties/steps/patternProperties/%5E%5Ba-zA-Z%5D.%2A%24/properties/entry"></a>**`entry`** *(string, required)*: The initial state for the step. Must match pattern: `^_?[a-zA-Z].*` ([Test](https://regexr.com/?expression=%5E_%3F%5Ba-zA-Z%5D.%2A)).

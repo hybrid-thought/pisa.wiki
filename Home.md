@@ -1,5 +1,8 @@
 # Process Instruction Set and Architecture
 
+## Interchange
+[JSON Schema](Interchange.md)
+
 ## Instructions
 ### Instantiation Operations
   - [InstantiateStep](InstantiateStep.md)
