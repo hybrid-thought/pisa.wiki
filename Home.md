@@ -27,5 +27,11 @@
   - [RollbackTransaction](RollbackTransaction.md)
 
 ### Timer Operations
-	- [StartTimer](StartTimer.md)
-	- [StopTimer](StopTimer.md)
+  - [StartTimer](StartTimer.md)
+  - [StopTimer](StopTimer.md)
+
+## Components
+  - [Templates](Templates.md)
+  - [Objects](Objects.md)
+  - [Agendas](Agendas.md)
+  -

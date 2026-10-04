@@ -1,0 +1,8 @@
+# PutParameter
+HTTP PUT an object. Uses [templating](Templates.md) to generate the URL and body.
+
+## Parameters
+|Parameter|Description|
+|---|---|
+|`url`|The URL of the object using [templating](Templates.md).|
+|`body`|The body of the POST request using [templating](Templates.md).|
