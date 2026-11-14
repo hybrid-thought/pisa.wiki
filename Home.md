@@ -8,7 +8,7 @@
   - [InstantiateStep](InstantiateStep.md)
   - [InstantiateProcess](InstantiateProcess.md)
 
-  ### Communication Operations
+### Communication Operations
   - [SendEvent](SendEvent.md)
 
 ### Parameter Operations
@@ -19,6 +19,7 @@
   - [GetParameter](GetParameter.md)
   - [PutParameter](PutParameter.md)
   - [PostParameter](PostParameter.md)
+  - [PatchParameter](PatchParameter.md)
   - [DeleteParameter](DeleteParameter.md)
 
 ### Transaction Operations
