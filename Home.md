@@ -1,5 +1,33 @@
 # Process Instruction Set and Architecture
 
+```mermaid
+flowchart
+subgraph tasks["Task Service"]
+  activity["Activity"]
+  process["Process"]
+
+  activity -.-> process
+  activity -.-> activity
+end
+
+interpreter["Interpreter"]
+timer["Timer Service"]
+
+subgraph objects["Object Service"]
+  transaction["Transaction Service"]
+  template["Template Service"]
+  rest@{shape: procs, label: "RESTful Service"}
+
+  transaction -.-> rest
+end
+
+timer <-.-> interpreter
+transaction <-.-> interpreter
+interpreter -.-> activity
+interpreter -.-> template
+template -.-> activity
+```
+
 ## Interchange
 [JSON Schema](Interchange.md)
 
@@ -34,5 +62,5 @@
 ## Components
   - [Templates](Templates.md)
   - [Objects](Objects.md)
-  - [Agendas](Agendas.md)
+  - [Tasks](Tasks.md)
   -
