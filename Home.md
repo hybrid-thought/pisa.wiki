@@ -29,38 +29,38 @@ template -.-> activity
 ```
 
 ## Interchange
-[JSON Schema](Interchange.md)
+[JSON Schema](Interchange)
 
 ## Instructions
 ### Instantiation Operations
-  - [InstantiateStep](InstantiateStep.md)
-  - [InstantiateProcess](InstantiateProcess.md)
+  - [InstantiateStep](InstantiateStep)
+  - [InstantiateProcess](InstantiateProcess)
 
 ### Communication Operations
-  - [SendEvent](SendEvent.md)
+  - [SendEvent](SendEvent)
 
 ### Parameter Operations
-  - [EmptyParameter](EmptyParameter.md)
-  - [SplitParameter](SplitParameter.md)
-  - [CopyParameterFrom](CopyParameterFrom.md)
-  - [CopyParameterTo](CopyParameterTo.md)
-  - [GetParameter](GetParameter.md)
-  - [PutParameter](PutParameter.md)
-  - [PostParameter](PostParameter.md)
-  - [PatchParameter](PatchParameter.md)
-  - [DeleteParameter](DeleteParameter.md)
+  - [EmptyParameter](EmptyParameter)
+  - [SplitParameter](SplitParameter)
+  - [CopyParameterFrom](CopyParameterFrom)
+  - [CopyParameterTo](CopyParameterTo)
+  - [GetParameter](GetParameter)
+  - [PutParameter](PutParameter)
+  - [PostParameter](PostParameter)
+  - [PatchParameter](PatchParameter)
+  - [DeleteParameter](DeleteParameter)
 
 ### Transaction Operations
-  - [BeginTransaction](BeginTransaction.md)
-  - [CommitTransaction](CommitTransaction.md)
-  - [RollbackTransaction](RollbackTransaction.md)
+  - [BeginTransaction](BeginTransaction)
+  - [CommitTransaction](CommitTransaction)
+  - [RollbackTransaction](RollbackTransaction)
 
 ### Timer Operations
-  - [StartTimer](StartTimer.md)
-  - [StopTimer](StopTimer.md)
+  - [StartTimer](StartTimer)
+  - [StopTimer](StopTimer)
 
 ## Components
-  - [Templates](Templates.md)
-  - [Objects](Objects.md)
-  - [Tasks](Tasks.md)
+  - [Templates](Templates)
+  - [Objects](Objects)
+  - [Tasks](Tasks)
   -
