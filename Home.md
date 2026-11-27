@@ -16,9 +16,9 @@ timer["Timer Service"]
 subgraph objects["Object Service"]
   transaction["Transaction Service"]
   template["Template Service"]
-  rest@{shape: procs, label: "RESTful Service"}
+  data@{shape: procs, label: "Data Service"}
 
-  transaction -.-> rest
+  transaction -.-> data
 end
 
 timer <-.-> interpreter
@@ -44,23 +44,25 @@ template -.-> activity
   - [SplitParameter](SplitParameter)
   - [CopyParameterFrom](CopyParameterFrom)
   - [CopyParameterTo](CopyParameterTo)
-  - [GetParameter](GetParameter)
-  - [PutParameter](PutParameter)
-  - [PostParameter](PostParameter)
-  - [PatchParameter](PatchParameter)
-  - [DeleteParameter](DeleteParameter)
-
+\
 ### Transaction Operations
   - [BeginTransaction](BeginTransaction)
   - [CommitTransaction](CommitTransaction)
   - [RollbackTransaction](RollbackTransaction)
+
+### Object Operations
+  - [FindObject](FindObject)
+  - [CreateObject](CreateObject)
+  - [ReadObject](ReadObject)
+  - [UpdateObject](UpdateObject)
+  - [DeleteObject](DeleteObject)
 
 ### Timer Operations
   - [StartTimer](StartTimer)
   - [StopTimer](StopTimer)
 
 ## Components
-  - [Templates](Templates)
-  - [Objects](Objects)
-  - [Tasks](Tasks)
-  -
+  - [Object Service](Objects)
+      - [Templates](Templates)
+  - [Task Service](Tasks)
+  - [Timer Service](Timers)
