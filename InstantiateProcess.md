@@ -4,5 +4,5 @@ Instantiates a process from a given process definition, storing the process ID i
 ## Parameters
 |Parameter|Description|
 |---|---|
-|`processName`|The name of the process to be instantiated.|
-|`parameterName`|The name of the parameter to store the process ID.|
+|`processLabel`|The label of the process to be instantiated.|
+|`processIdName`|The name of the parameter to store the process ID.|

@@ -4,5 +4,5 @@ Send an event to a step instance. If the instance parameter contains multiple va
 ## Parameters
 |Parameter|Description|
 |---|---|
-|`instanceName`|The name of a parameter containing the instance to copy the parameter to.|
-|`eventName`|The name of the event to send.|
+|`stepIdName`|The name of a parameter containing the stepinstance ID to send the event to.|
+|`eventLabel`|The event to send.|

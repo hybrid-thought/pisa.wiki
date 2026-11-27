@@ -4,5 +4,5 @@ Instantiates a step from a given step definition, storing the step ID in a param
 ## Parameters
 |Parameter|Description|
 |---|---|
-|`stepName`|The name of the step to be instantiated.|
-|`parameterName`|The name of the parameter to store the step ID.|
+|`stepLabel`|The label of the step to be instantiated.|
+|`stepIdName`|The name of the parameter to store the step ID.|

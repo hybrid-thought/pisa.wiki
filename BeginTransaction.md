@@ -1,7 +1,8 @@
 # BeginTransaction
-Begin a distributed transaction, storing the transaction ID in a named parameter.
+Begin a transaction, storing the transaction ID in a named parameter.
 
 ## Parameters
 |Parameter|Description|
 |---|---|
-|`parameterName`|The name of the parameter to store the transaction ID.|
+|`transactionIdName`|The name of the parameter to store the transaction ID.|
+|`rollbackLabel`|The event to be triggered if the transaction rolls back.|

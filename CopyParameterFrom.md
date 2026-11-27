@@ -4,6 +4,6 @@ Copy a parameter value from another step instance. If the instance parameter con
 ## Parameters
 |Parameter|Description|
 |---|---|
-|`instanceName`|The name of a parameter containing the instance to copy the parameter from.|
-|`sourceName`|The name of the parameter to copy from the source.|
+|`stepIdName`|The name of a parameter containing the step instance ID to copy the parameter from.|
+|`sourceName`|The name of the parameter to copy from.|
 |`destinationName`|The name of the parameter to copy into.|
