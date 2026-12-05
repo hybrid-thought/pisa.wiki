@@ -1,4 +1,4 @@
-# WriteObject
+# UpdateObject
 Write to an object referenced by the ID stored in a parameter.
 
 ## Parameters
